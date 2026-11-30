@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <component type="desktop">
   <id>net.filebot.FileBot</id>
   <name>FileBot</name>
@@ -40,6 +40,7 @@
   <screenshots>
     <screenshot type="default">
       <caption>FileBot :: Rename</caption>
+      <caption xml:lang="de">FileBot :: Umbenennen</caption>
       <image type="source">https://raw.githubusercontent.com/flathub/net.filebot.FileBot/master/screenshots/rename.png</image>
     </screenshot>
     <screenshot>
