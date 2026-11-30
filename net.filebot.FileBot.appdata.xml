@@ -27,9 +27,6 @@
        </ul>
        <p>
        FileBot is a powerful tool for media enthusiasts looking to streamline their library management. Its ease of use and flexibility make it an ideal solution for anyone seeking to organize their TV shows, movies, and anime collections.</p>
-       <p>
-         NOTE: This application is not verified by, affiliated with, or supported by Point Planck Limited.
-       </p>
    </description>
   <launchable type="desktop-id">net.filebot.FileBot.desktop</launchable>
   <content_rating type="oars-1.1"/>
