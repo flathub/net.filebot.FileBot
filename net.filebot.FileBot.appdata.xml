@@ -5,28 +5,39 @@
   <project_license>LicenseRef-proprietary=https://www.filebot.net/eula.html</project_license>
   <developer_name>rednoah</developer_name>
   <summary>Rename media files perfectly</summary>
+   <summary xml:lang="de">Mediendateien zuverlässig umbenennen</summary>
    <description>
        <p>
        FileBot is a comprehensive tool for renaming and organizing your TV shows, movies, and anime collections. Its advanced features enable you to match and rename media files against online databases, download artwork and cover images, fetch subtitles, write metadata, and more.
        </p>
+       <p xml:lang="de">FileBot ist ein vielseitiges Werkzeug zum Umbenennen und Organisieren Ihrer Serien-, Film- und Anime-Sammlung. Es kann Mediendateien mithilfe von Online-Datenbanken zuordnen und umbenennen, Illustrationen und Titelbilder herunterladen, Untertitel abrufen, Metadaten schreiben und vieles mehr.</p>
        <p>
        With FileBot, you can efficiently manage your media library by automatically updating file names and metadata, ensuring consistency across all your devices and platforms.
        </p>
+       <p xml:lang="de">FileBot aktualisiert Dateinamen und Metadaten automatisch. So lässt sich Ihre Mediathek effizient verwalten und bleibt auf allen Geräten und Plattformen einheitlich organisiert.</p>
        <p>
        The application supports multiple database sources, including TheMovieDB, IMDB, and MyAnimeList, allowing you to keep your collection up-to-date and easily accessible.
        </p>
+       <p xml:lang="de">Die Anwendung unterstützt mehrere Datenbanken, darunter TheMovieDB, IMDb und MyAnimeList. So bleibt Ihre Sammlung auf dem neuesten Stand und leicht zugänglich.</p>
        <p>
        FileBot also includes features for advanced media management, such as automatic file organization, duplicate file detection, and customizable naming conventions.
        </p>
+       <p xml:lang="de">FileBot bietet auch erweiterte Funktionen zur Medienverwaltung: Es kann Dateien automatisch sortieren, Duplikate erkennen und Dateinamen nach eigenen Regeln vergeben.</p>
        <ul>
        <li>Matches and renames media files against online databases</li>
+       <li xml:lang="de">Ordnet Mediendateien anhand von Online-Datenbanken zu und benennt sie um</li>
        <li>Downloads artwork and cover images from various sources</li>
+       <li xml:lang="de">Lädt Illustrationen und Titelbilder aus verschiedenen Quellen herunter</li>
        <li>Fetches subtitles and other metadata for accurate identification</li>
+       <li xml:lang="de">Ruft Untertitel und weitere Metadaten zur eindeutigen Zuordnung ab</li>
        <li>Automatically writes updated metadata to file names</li>
+       <li xml:lang="de">Übernimmt aktualisierte Metadaten automatisch in die Dateinamen</li>
        <li>Supports multiple database sources, including TheMovieDB, IMDB, and MyAnimeList</li>
+       <li xml:lang="de">Unterstützt mehrere Datenbanken, darunter TheMovieDB, IMDb und MyAnimeList</li>
        </ul>
        <p>
        FileBot is a powerful tool for media enthusiasts looking to streamline their library management. Its ease of use and flexibility make it an ideal solution for anyone seeking to organize their TV shows, movies, and anime collections.</p>
+   <p xml:lang="de">FileBot erleichtert die Verwaltung großer Mediatheken. Mit seiner einfachen Bedienung und seinen flexiblen Einstellungen eignet es sich für alle, die ihre Serien, Filme und Anime übersichtlich organisieren möchten.</p>
    </description>
   <launchable type="desktop-id">net.filebot.FileBot.desktop</launchable>
   <content_rating type="oars-1.1"/>
@@ -37,10 +48,12 @@
   <screenshots>
     <screenshot type="default">
       <caption>FileBot :: Rename</caption>
+      <caption xml:lang="de">FileBot :: Umbenennen</caption>
       <image type="source">https://raw.githubusercontent.com/flathub/net.filebot.FileBot/master/screenshots/rename.png</image>
     </screenshot>
     <screenshot>
       <caption>FileBot :: Rename :: Format Editor</caption>
+      <caption xml:lang="de">FileBot :: Umbenennen :: Formateditor</caption>
       <image type="source">https://raw.githubusercontent.com/flathub/net.filebot.FileBot/master/screenshots/rename.format.png</image>
     </screenshot>
   </screenshots>
@@ -49,8 +62,11 @@
       <description>
         <ul>
           <li>Improved movie / series / episode auto-detection</li>
+          <li xml:lang="de">Verbesserte automatische Erkennung von Filmen, Serien und Folgen</li>
           <li>Improved column edit behaviour</li>
+          <li xml:lang="de">Verbesserte Bearbeitung von Spalten</li>
           <li>Lots of minor improvements and bug fixes</li>
+        <li xml:lang="de">Viele kleinere Verbesserungen und Fehlerbehebungen</li>
         </ul>
       </description>
     </release>
@@ -265,7 +281,7 @@
         <keyword>media metadata</keyword>
         <keyword>anime renamer</keyword>
         <keyword>video renaming tool</keyword>
-    </keywords>
+    <keyword xml:lang="de">Serien umbenennen</keyword><keyword xml:lang="de">Dateien organisieren</keyword><keyword xml:lang="de">Medienmetadaten</keyword><keyword xml:lang="de">Anime umbenennen</keyword><keyword xml:lang="de">Videos umbenennen</keyword></keywords>
   <branding>
       <color type="primary" scheme_preference="light">#FF9933</color>
       <color type="primary" scheme_preference="dark">#4A647B</color>
