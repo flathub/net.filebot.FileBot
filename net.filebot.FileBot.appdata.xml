@@ -59,7 +59,14 @@
   </screenshots>
   <releases>
     <release version="5.3.1" date="2026-12-21">
-      <description></description>
+      <description>
+        <ul>
+          <li>Improved automatic detection of movies, series, and episodes</li>
+          <li>Improved support for very long file paths</li>
+          <li>Improved Column Edit tools</li>
+          <li>Minor improvements and bug fixes</li>
+        </ul>
+      </description>
     </release>
     <release version="5.3.0" date="2026-09-10">
       <description>
