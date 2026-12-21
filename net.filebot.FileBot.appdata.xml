@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop">
   <id>net.filebot.FileBot</id>
-  <name>FileBot</name>
+  <name translate="no">FileBot</name>
   <project_license>LicenseRef-proprietary=https://www.filebot.net/eula.html</project_license>
-  <developer_name>rednoah</developer_name>
+  <developer_name translate="no">rednoah</developer_name>
   <summary>Rename media files perfectly</summary>
    <summary xml:lang="de">Mediendateien zuverlässig umbenennen</summary>
    <description>
