@@ -1,11 +1,12 @@
 #!/bin/sh
 FILEBOT_HOME="/app"
 
-
-if [[ $XDG_SESSION_TYPE == "wayland" ]]
-then
-    WAYLAND_DISPLAY=
+if [ -n "$WAYLAND_DISPLAY" ]; then
+    AWT_TOOLKIT=WLToolkit
+else
+    AWT_TOOLKIT=XToolkit
 fi
+JAVA_OPTS="-Dawt.toolkit.name=$AWT_TOOLKIT $JAVA_OPTS"
 
 # select application data folder
 APP_DATA="$XDG_CONFIG_HOME/filebot"

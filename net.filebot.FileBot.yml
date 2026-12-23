@@ -2,13 +2,12 @@ app-id: net.filebot.FileBot
 runtime: org.freedesktop.Platform
 runtime-version: '25.08'
 sdk: org.freedesktop.Sdk
-sdk-extensions:
-  - org.freedesktop.Sdk.Extension.openjdk25
 command: filebot.sh
 separate-locales: false
 finish-args:
   - --share=ipc
-  - --socket=x11
+  - --socket=wayland
+  - --socket=fallback-x11
   - --env=PATH=/usr/bin:/app/bin:/app/jre/bin
   - --env=JAVA_HOME=/app/jre
   - --share=network
@@ -20,10 +19,22 @@ finish-args:
   - --filesystem=/run/media
   - --filesystem=/mnt
 modules:
-  - name: openjdk
+  - name: jetbrains-runtime
     buildsystem: simple
     build-commands:
-      - /usr/lib/sdk/openjdk25/install.sh
+      - mkdir -p /app/jre
+      - cp -a bin conf legal lib release /app/jre/
+    sources:
+      - type: archive
+        url: https://cache-redirector.jetbrains.com/intellij-jbr/jbr-25.0.5.1-linux-x64-b635.117.tar.gz
+        sha256: 305400942dd19c61dcec9b19f8dabe3d6f2e5db3bf35da265c1dc9a0c533f3cf
+        only-arches:
+          - x86_64
+      - type: archive
+        url: https://cache-redirector.jetbrains.com/intellij-jbr/jbr-25.0.5.1-linux-aarch64-b635.117.tar.gz
+        sha256: 818aec4c7466ba5254a3e7603fc15fe8600b0247ba1dbb088a4422f11e1f52e7
+        only-arches:
+          - aarch64
   - name: chromaprint
     buildsystem: cmake-ninja
     config-opts:
